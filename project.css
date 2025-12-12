@@ -1,0 +1,181 @@
+#wrapper {
+    margin-left:auto;
+          margin-right: auto;
+          width: 75%; 
+}
+.tech {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+nav {
+    text-align: center;
+    padding-top: 0.5em;
+    background-color: #0077b6;
+    height: 30px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+h1 {
+    text-align: center;
+    color: #03045e;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: white;
+    padding: 0.5em 1em 0.5em 1em;
+    border-radius: 15px;
+    margin-bottom: 0.5em;
+}
+footer {
+    text-align: center;
+    clear: both;
+}
+.mainimg {
+    width: 350px;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    height: 250px;
+}
+.sub1 {
+    display: block;
+    clear: left;
+    text-align: left;
+    margin-right: 5px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.sub2 {
+    display: block;
+    text-align: right;
+    margin-left: 170pxpx;
+    clear: right;
+    padding-right: 1em;
+    font-family: 'Courier New', Courier, monospace;
+}
+.grnaimg {
+    float: right;
+    width: 300px;
+    margin-bottom: 20px;
+}
+.cas9img {
+    float: left;
+    width: 200px;
+}
+body {
+    background-image: url("crisprbg1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+main {
+    background-color: rgba( 255, 255, 255, 0.6);
+    padding: 1em;
+    overflow: auto;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    overflow: hidden;
+}
+
+tr:nth-of-type(even) {
+  background-color: #caf0f8;       
+}
+tr:nth-of-type(odd) {
+    background-color: white;
+}
+table {
+  width: 90%;
+  margin: 0 auto;                  
+  border: 1px solid #3399cc;      
+  border-collapse: collapse;      
+}
+td, th {
+  padding: 5px;
+  border: 1px solid #3399cc;       
+}
+h1 {
+    height: 200%;
+    padding-top: 1em;
+}
+nav a {
+    text-decoration: none;
+    padding: 1em;
+    font-size: 1.25em;
+    color: #caf0f8;
+    font-family: 'Courier New', Courier, monospace;
+}
+hr {
+        border: 1px dashed #03045e;
+        margin: 20px 0;
+        height: 3px;
+}
+a:link {
+    color: #caf0f8;
+}
+a:visited {
+        color: #90e0ef;
+}
+a:hover {
+        color: #00b4b8;
+}
+.container {
+    display: flex;
+}
+.column-left {
+    width: 50%;            
+    box-sizing: border-box;
+    float: left;
+    background-color: rgba(0, 119, 182, 0.6);
+    border-radius: 15px;
+}
+.column-right {
+    width: 50%;
+    box-sizing: border-box;
+    float: right;
+}
+.hcdpic {
+    float: left;
+    width: 470px;
+    margin-left: 1.5em;
+}
+p {
+    padding: 0.5em
+}
+h2 {
+    padding: 0.5em;
+}
+.mybpc3 {
+    float: right;
+    width: 400px;
+    margin-top: 0.5em;
+    margin-right: 3em;
+}
+.left-column {
+   float: left;
+    width: 500px;
+    margin-right: 0%;
+    background-color: rgba(0, 119, 182, 0.15);
+    padding: 0.5em;
+    border-radius: 15px;
+}
+.right-column {
+    float: right;
+    width: 250px;
+    background-color:rgb(0, 119, 182, 0.6);
+    padding: 0.5em;
+    border-radius: 15px;
+}
+.center-column {
+    width: 490px;
+    height: 350px;
+}
+.crisprnhcm {
+    width: 450px;
+    height: 330px;
+}
+.container1 {
+    display: flex;
+}
+.nailong {
+    width: 120px;
+    height: 220px;
+    padding-left: 10px;
+}
